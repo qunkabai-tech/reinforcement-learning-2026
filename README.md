@@ -1,7 +1,7 @@
 # Reinforcement Learning — Course Materials
 
-**Astana IT University · Academic year 2026–2027**
-**Instructor:** Maxutova Kundyz, PhD, Assistant Professor
+**Astana IT University · Academic year 2026–2027**  
+**Instructor:** Maxutova Kundyz, PhD, Assistant Professor  
 **Contact:** qunkabai@gmail.com
 
 Welcome! This repository contains the lecture slides, practice notebooks and assignments for the course *Reinforcement Learning*. New materials are added every week.
@@ -10,19 +10,20 @@ Welcome! This repository contains the lecture slides, practice notebooks and ass
 
 ## Course schedule
 
-| Week | Topic | Materials |
+| Week | Topic | Folder |
 |---|---|---|
-| 1 | Introduction to Reinforcement Learning | [Slides (PDF)](Week01_Introduction_to_Reinforcement_Learning.pdf) |
-| 2 | Tabular MDP planning | coming soon |
-| 3 | Tabular RL policy evaluation | coming soon |
-| 4 | Q-learning | coming soon |
-| 5 | Value function approximation · **Midterm** | coming soon |
-| 6 | CNNs and Deep Q-learning | coming soon |
-| 7 | Deep RL continued | coming soon |
-| 8 | Policy search methods | coming soon |
-| 9 | Fast learning | coming soon |
-| 10 | Batch reinforcement learning · **Endterm** | coming soon |
+| 1 | Introduction to Reinforcement Learning | [week01](week01) |
+| 2 | Tabular MDP planning | [week02](week02) |
+| 3 | Tabular RL policy evaluation | [week03](week03) |
+| 4 | Q-learning | [week04](week04) |
+| 5 | Value function approximation · **Midterm** | [week05](week05) |
+| 6 | CNNs and Deep Q-learning | [week06](week06) |
+| 7 | Deep RL continued | [week07](week07) |
+| 8 | Policy search methods | [week08](week08) |
+| 9 | Fast learning | [week09](week09) |
+| 10 | Batch reinforcement learning · **Endterm** | [week10](week10) |
 
+Each week has its own folder with the slides, notebooks and assignments.
 Each week: 2 hours of lecture + 3 hours of practice.
 
 ---
