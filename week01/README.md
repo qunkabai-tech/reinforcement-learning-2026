@@ -2,14 +2,25 @@
 
 **Reading:** Sutton & Barto, *Reinforcement Learning: An Introduction*, Chapter 1 and Sections 2.1–2.7
 
-## Materials
+## Lecture
 
-- Lecture slides, hour 1 — Introduction to RL: [Week01_Introduction_to_Reinforcement_Learning.pdf](Week01_Introduction_to_Reinforcement_Learning.pdf)
-- Lecture slides, hour 2 — 1.1 Multi-armed and contextual bandits: [Week01_Lecture_1.1_Bandits.pdf](Week01_Lecture_1.1_Bandits.pdf)
-- Lecture notes (summary of the book chapters, with self-check questions): [Week01_Lecture_Notes_EN.md](Week01_Lecture_Notes_EN.md)
-- Code from lecture 1.1 (bandits): [bandits_week1.py](bandits_week1.py) — ε-greedy, UCB, Thompson sampling, replay evaluation, LinUCB
+- Slides, hour 1 — Introduction to RL: [Week01_Introduction_to_Reinforcement_Learning.pdf](Week01_Introduction_to_Reinforcement_Learning.pdf)
+- Slides, hour 2 — 1.1 Multi-armed and contextual bandits: [Week01_Lecture_1.1_Bandits.pdf](Week01_Lecture_1.1_Bandits.pdf)
+- Lecture notes (summary of the book chapters, with self-check questions): [Week01_Lecture_Notes_EN.md](Week01_Lecture_Notes_EN.md) · [PDF with figures](Week01_Lecture_Notes_EN.pdf)
+- Code from lecture 1.1: [bandits_week1.py](bandits_week1.py) — ε-greedy, UCB, Thompson sampling, replay evaluation, LinUCB
 
-## How to run the code
+## Practice — Bandits on a click log
+
+Notebook: [Week01_Practice_Bandits.ipynb](Week01_Practice_Bandits.ipynb)
+
+**[▶ Open in Google Colab](https://colab.research.google.com/github/qunkabai-tech/reinforcement-learning-2026/blob/main/week01/Week01_Practice_Bandits.ipynb)** — no installation needed. Then *File → Save a copy in Drive* to keep your work.
+
+| Session | Parts of the notebook |
+|---|---|
+| Monday (2 h) | Part 1 — generate and explore a 1M-row click log · Part 2 — code ε-greedy, UCB, Thompson sampling |
+| Wednesday (1 h) | Part 3 — compare the agents by regret · Part 4 — replay evaluation on the log · Assignment A1 handed out |
+
+## How to run the lecture code
 
 ```bash
 pip install numpy
