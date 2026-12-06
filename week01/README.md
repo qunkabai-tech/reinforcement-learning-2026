@@ -4,7 +4,8 @@
 
 ## Materials
 
-- Lecture slides: [Week01_Introduction_to_Reinforcement_Learning.pdf](Week01_Introduction_to_Reinforcement_Learning.pdf)
+- Lecture slides, hour 1 — Introduction to RL: [Week01_Introduction_to_Reinforcement_Learning.pdf](Week01_Introduction_to_Reinforcement_Learning.pdf)
+- Lecture slides, hour 2 — 1.1 Multi-armed and contextual bandits: [Week01_Lecture_1.1_Bandits.pdf](Week01_Lecture_1.1_Bandits.pdf)
 - Lecture notes (summary of the book chapters, with self-check questions): [Week01_Lecture_Notes_EN.md](Week01_Lecture_Notes_EN.md)
 - Code from lecture 1.1 (bandits): [bandits_week1.py](bandits_week1.py) — ε-greedy, UCB, Thompson sampling, replay evaluation, LinUCB
 
