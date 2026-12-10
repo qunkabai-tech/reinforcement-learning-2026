@@ -20,6 +20,12 @@ Notebook: [Week01_Practice_Bandits.ipynb](Week01_Practice_Bandits.ipynb)
 | Monday (2 h) | Part 1 — generate and explore a 1M-row click log · Part 2 — code ε-greedy, UCB, Thompson sampling |
 | Wednesday (1 h) | Part 3 — compare the agents by regret · Part 4 — replay evaluation on the log · Assignment A1 handed out |
 
+## Assignment A1 — Bandits on a large click log (100 points, deadline: end of Week 2)
+
+- Task, grading criteria and control questions: [A1_Assignment_Bandits.md](A1_Assignment_Bandits.md)
+- Starter notebook: [A1_Bandits_Click_Log_STUDENT.ipynb](A1_Bandits_Click_Log_STUDENT.ipynb) · **[▶ Open in Google Colab](https://colab.research.google.com/github/qunkabai-tech/reinforcement-learning-2026/blob/main/week01/A1_Bandits_Click_Log_STUDENT.ipynb)**
+- Put the last 4 digits of your student ID in `STUDENT_SEED`, answer the 7 control questions at the end, and submit `A1_<StudentID>.ipynb` to Moodle.
+
 ## How to run the lecture code
 
 ```bash
