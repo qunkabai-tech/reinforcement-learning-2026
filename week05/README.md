@@ -1,9 +1,12 @@
-# Week 5 — Value function approximation
+# Week 5 — Value Function Approximation
 
-**Reading:** Sutton & Barto, *Reinforcement Learning: An Introduction*, Chapter 5
+**Reading:** Sutton & Barto (2018), Sections 9.1–9.5, 9.7, 10.1, 11.3.
 
-**Exam:** Midterm this week
+**Midterm exam** (mini-project) this week.
 
-## Materials
+## Lecture
+| File | What it is |
+|---|---|
+| [Week05_Lecture_Notes_EN.pdf](Week05_Lecture_Notes_EN.pdf) | Lecture notes (read before or after the lecture) |
 
-- Coming soon
+Slides, practice notebook and code will be added this week.
